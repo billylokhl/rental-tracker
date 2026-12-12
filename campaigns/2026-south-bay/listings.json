@@ -52,7 +52,7 @@
       "fee": "$50"
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:14.689230+00:00",
+    "updated_at": "2026-12-12T02:27:45.107418+00:00",
     "unit_number": "422",
     "available_date": "Available Now",
     "deposit": "$1,000",
@@ -124,7 +124,7 @@
       "fee": "$50"
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:15.230861+00:00",
+    "updated_at": "2026-12-12T02:27:45.786617+00:00",
     "unit_number": "116",
     "available_date": "Available Now",
     "deposit": "$1,000",
@@ -196,7 +196,7 @@
       "fee": "$50"
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:15.230897+00:00",
+    "updated_at": "2026-12-12T02:27:45.786656+00:00",
     "unit_number": "441",
     "available_date": "Available Now",
     "deposit": "$1,000",
@@ -268,7 +268,7 @@
       "fee": "$50"
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:15.230907+00:00",
+    "updated_at": "2026-12-12T02:27:45.786665+00:00",
     "unit_number": "205",
     "available_date": "Available Now",
     "deposit": "$1,500",
@@ -298,9 +298,9 @@
     "url": "https://www.zillow.com/b/avana-san-jose-san-jose-ca/37.31383,-121.84062_ll/",
     "type": "Apartment",
     "status": "available",
-    "rent_display": "$1,031 - $8,329",
-    "rent_min": 1031,
-    "rent_max": 8329,
+    "rent_display": "$3,000 - $7,500",
+    "rent_min": 3000,
+    "rent_max": 7500,
     "bedrooms": 1.0,
     "bathrooms": 1.0,
     "sqft": 612,
@@ -351,7 +351,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:15.642905+00:00",
+    "updated_at": "2026-12-12T02:27:46.296991+00:00",
     "unit_number": "",
     "available_date": "Available Now",
     "deposit": "$1,000",
@@ -434,7 +434,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:16.251407+00:00",
+    "updated_at": "2026-12-12T02:27:46.859497+00:00",
     "unit_number": "124",
     "available_date": "Available Now",
     "deposit": "$1,000",
@@ -517,7 +517,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:16.251448+00:00",
+    "updated_at": "2026-12-12T02:27:46.859531+00:00",
     "unit_number": "218",
     "available_date": "Available Now",
     "deposit": "$1,500",
@@ -600,7 +600,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:16.762669+00:00",
+    "updated_at": "2026-12-12T02:27:47.489800+00:00",
     "unit_number": "104",
     "available_date": "Available Now",
     "deposit": "$1,000",
@@ -683,7 +683,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:16.762714+00:00",
+    "updated_at": "2026-12-12T02:27:47.489843+00:00",
     "unit_number": "208",
     "available_date": "Available Now",
     "deposit": "$1,200",
@@ -755,7 +755,7 @@
       "fee": "$50"
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:17.375035+00:00",
+    "updated_at": "2026-12-12T02:27:48.088568+00:00",
     "media_album_url": "https://photos.app.goo.gl/4vj1dbSNDZAoC4uV9",
     "unit_number": "Unit 1-360",
     "available_date": "Available Now",
@@ -828,7 +828,7 @@
       "fee": "$50"
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:17.375072+00:00",
+    "updated_at": "2026-12-12T02:27:48.088607+00:00",
     "media_album_url": "https://photos.app.goo.gl/4vj1dbSNDZAoC4uV9",
     "unit_number": "Unit 2-352",
     "available_date": "Available Now",
@@ -901,7 +901,7 @@
       "fee": "$50"
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:17.375083+00:00",
+    "updated_at": "2026-12-12T02:27:48.088615+00:00",
     "media_album_url": "https://photos.app.goo.gl/4vj1dbSNDZAoC4uV9",
     "unit_number": "Unit 2-462",
     "available_date": "Available Now",
@@ -974,7 +974,7 @@
       "fee": "$50"
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:17.375091+00:00",
+    "updated_at": "2026-12-12T02:27:48.088619+00:00",
     "media_album_url": "https://photos.app.goo.gl/4vj1dbSNDZAoC4uV9",
     "unit_number": "Unit 2-265",
     "available_date": "Available Now",
@@ -1047,7 +1047,7 @@
       "fee": "$50"
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:17.375098+00:00",
+    "updated_at": "2026-12-12T02:27:48.088623+00:00",
     "media_album_url": "https://photos.app.goo.gl/4vj1dbSNDZAoC4uV9",
     "unit_number": "Unit 3-357",
     "available_date": "Available Now",
@@ -1120,7 +1120,7 @@
       "fee": "$50"
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:17.375105+00:00",
+    "updated_at": "2026-12-12T02:27:48.088628+00:00",
     "media_album_url": "https://photos.app.goo.gl/4vj1dbSNDZAoC4uV9",
     "unit_number": "Unit 3-416",
     "available_date": "Available Now",
@@ -1193,7 +1193,7 @@
       "fee": "$50"
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:17.375112+00:00",
+    "updated_at": "2026-12-12T02:27:48.088632+00:00",
     "media_album_url": "https://photos.app.goo.gl/4vj1dbSNDZAoC4uV9",
     "unit_number": "Unit 3-412",
     "available_date": "Available Now",
@@ -1266,7 +1266,7 @@
       "fee": "$50"
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:17.375119+00:00",
+    "updated_at": "2026-12-12T02:27:48.088636+00:00",
     "media_album_url": "https://photos.app.goo.gl/4vj1dbSNDZAoC4uV9",
     "unit_number": "Unit 2-213",
     "available_date": "Available Now",
@@ -1350,7 +1350,7 @@
       "fee": "$35"
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:17.852721+00:00",
+    "updated_at": "2026-12-12T02:27:48.847775+00:00",
     "media_album_url": "https://photos.app.goo.gl/UknAJvHirXMBq5FK8",
     "unit_number": "419",
     "available_date": "Available Now",
@@ -1434,7 +1434,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:18.329642+00:00",
+    "updated_at": "2026-12-12T02:27:49.621581+00:00",
     "unit_number": "",
     "available_date": "Available Now",
     "deposit": "$1,000",
@@ -1464,9 +1464,9 @@
     "url": "https://www.zillow.com/homedetails/1957-California-St-Mountain-View-CA-94040/19524458_zpid/",
     "type": "Apartment",
     "status": "off-market",
-    "rent_display": "$2,361 - $5,058",
+    "rent_display": "$2,361 - $4,940",
     "rent_min": 2361,
-    "rent_max": 5058,
+    "rent_max": 4940,
     "bedrooms": 3.0,
     "bathrooms": 1.0,
     "sqft": 974,
@@ -1517,7 +1517,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:19.101515+00:00",
+    "updated_at": "2026-12-12T02:27:50.374112+00:00",
     "unit_number": "",
     "crime_safety": {
       "name": "94040: South Mountain View",
@@ -1545,9 +1545,9 @@
     "url": "https://www.zillow.com/apartments/san-jose-ca/rosewalk-apartment-homes/5XjPZx/",
     "type": "Apartment",
     "status": "available",
-    "rent_display": "$2,876 - $3,275",
-    "rent_min": 2876,
-    "rent_max": 3275,
+    "rent_display": "$3,019 - $3,349",
+    "rent_min": 3019,
+    "rent_max": 3349,
     "bedrooms": 1.0,
     "bathrooms": 1.0,
     "sqft": 811,
@@ -1598,7 +1598,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:19.724034+00:00",
+    "updated_at": "2026-12-12T02:27:50.972966+00:00",
     "unit_number": "",
     "available_date": "Available Now",
     "deposit": "$1,000",
@@ -1628,9 +1628,9 @@
     "url": "https://www.zillow.com/apartments/san-jose-ca/blue-hills-west-apartments/5XjRrr/",
     "type": "Apartment",
     "status": "available",
-    "rent_display": "$2,700",
-    "rent_min": 2700,
-    "rent_max": 2700,
+    "rent_display": "$2,595 - $10,500",
+    "rent_min": 2595,
+    "rent_max": 10500,
     "bedrooms": 1.0,
     "bathrooms": 1.0,
     "sqft": 675,
@@ -1681,7 +1681,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:20.162641+00:00",
+    "updated_at": "2026-12-12T02:27:51.642273+00:00",
     "media_album_url": "https://photos.app.goo.gl/vb5KjRGheGPUtH6x7, https://photos.app.goo.gl/yNB4GGZHmfGGjssD8",
     "unit_number": "",
     "available_date": "Available Now",
@@ -1765,7 +1765,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:20.805485+00:00",
+    "updated_at": "2026-12-12T02:27:52.160287+00:00",
     "unit_number": "101",
     "available_date": "Available Now",
     "deposit": "$1,000",
@@ -1848,7 +1848,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:20.805519+00:00",
+    "updated_at": "2026-12-12T02:27:52.160319+00:00",
     "unit_number": "102",
     "available_date": "Available Now",
     "deposit": "$1,000",
@@ -1931,7 +1931,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:20.805528+00:00",
+    "updated_at": "2026-12-12T02:27:52.160325+00:00",
     "unit_number": "201",
     "available_date": "Available Now",
     "deposit": "$1,000",
@@ -2014,7 +2014,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:20.805536+00:00",
+    "updated_at": "2026-12-12T02:27:52.160329+00:00",
     "unit_number": "202",
     "available_date": "Available Now",
     "deposit": "$1,200",
@@ -2097,7 +2097,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:20.805543+00:00",
+    "updated_at": "2026-12-12T02:27:52.160333+00:00",
     "unit_number": "305",
     "available_date": "Available Now",
     "deposit": "$1,200",
@@ -2180,7 +2180,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:21.484320+00:00",
+    "updated_at": "2026-12-12T02:27:52.746102+00:00",
     "media_album_url": "https://photos.app.goo.gl/6JLbDcsJKrtp2oj46",
     "unit_number": "104",
     "available_date": "Available Now",
@@ -2264,7 +2264,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:21.484356+00:00",
+    "updated_at": "2026-12-12T02:27:52.746148+00:00",
     "media_album_url": "https://photos.app.goo.gl/6JLbDcsJKrtp2oj46",
     "unit_number": "212",
     "available_date": "Available Now",
@@ -2348,7 +2348,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:21.484366+00:00",
+    "updated_at": "2026-12-12T02:27:52.746155+00:00",
     "media_album_url": "https://photos.app.goo.gl/6JLbDcsJKrtp2oj46",
     "unit_number": "318",
     "available_date": "Available Now",
@@ -2432,7 +2432,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:21.484374+00:00",
+    "updated_at": "2026-12-12T02:27:52.746160+00:00",
     "media_album_url": "https://photos.app.goo.gl/6JLbDcsJKrtp2oj46",
     "unit_number": "422",
     "available_date": "Available Now",
@@ -2516,7 +2516,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:21.484381+00:00",
+    "updated_at": "2026-12-12T02:27:52.746166+00:00",
     "media_album_url": "https://photos.app.goo.gl/6JLbDcsJKrtp2oj46",
     "unit_number": "508",
     "available_date": "Available Now",
@@ -2600,7 +2600,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:21.484388+00:00",
+    "updated_at": "2026-12-12T02:27:52.746170+00:00",
     "media_album_url": "https://photos.app.goo.gl/6JLbDcsJKrtp2oj46",
     "unit_number": "614",
     "available_date": "Available Now",
@@ -2631,12 +2631,12 @@
     "url": "https://www.zillow.com/apartments/sunnyvale-ca/casa-alberta/5XjVh8/",
     "type": "Apartment",
     "status": "available",
-    "rent_display": "$3,050 - $4,150",
-    "rent_min": 3050,
+    "rent_display": "$3,995 - $4,150",
+    "rent_min": 3995,
     "rent_max": 4150,
-    "bedrooms": 1.0,
-    "bathrooms": 1.0,
-    "sqft": 600,
+    "bedrooms": 2.0,
+    "bathrooms": 2.0,
+    "sqft": 1000,
     "lease_length": "6 or 12 months",
     "location": {
       "lat": 37.3419377,
@@ -2684,7 +2684,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:22.123644+00:00",
+    "updated_at": "2026-12-12T02:27:53.444622+00:00",
     "unit_number": "",
     "available_date": "Available Now",
     "deposit": "$1,500",
@@ -2767,7 +2767,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:22.735823+00:00",
+    "updated_at": "2026-12-12T02:27:53.967281+00:00",
     "unit_number": "108",
     "available_date": "Available Now",
     "deposit": "$1,000",
@@ -2850,7 +2850,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:22.735856+00:00",
+    "updated_at": "2026-12-12T02:27:53.967315+00:00",
     "unit_number": "216",
     "available_date": "Available Now",
     "deposit": "$1,000",
@@ -2933,7 +2933,7 @@
       "fee": "$35"
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:23.338410+00:00",
+    "updated_at": "2026-12-12T02:27:54.808682+00:00",
     "unit_number": "Apt 518",
     "crime_safety": {
       "name": "94539: Fremont Mission San Jose",
@@ -3014,7 +3014,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:23.920640+00:00",
+    "updated_at": "2026-12-12T02:27:55.370267+00:00",
     "unit_number": "252103",
     "available_date": "Available Now",
     "deposit": "$1,000",
@@ -3097,7 +3097,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:23.920676+00:00",
+    "updated_at": "2026-12-12T02:27:55.370301+00:00",
     "unit_number": "266203",
     "available_date": "Available Now",
     "deposit": "$1,500",
@@ -3127,9 +3127,9 @@
     "url": "https://www.zillow.com/apartments/san-jose-ca/san-marino/5XjTtX/",
     "type": "Apartment",
     "status": "available",
-    "rent_display": "$2,769 - $3,138",
-    "rent_min": 2769,
-    "rent_max": 3138,
+    "rent_display": "$2,636 - $3,023",
+    "rent_min": 2636,
+    "rent_max": 3023,
     "bedrooms": 1.0,
     "bathrooms": 1.0,
     "sqft": 701,
@@ -3180,7 +3180,7 @@
       "fee": ""
     },
     "created_at": "2026-08-12T00:00:00Z",
-    "updated_at": "2026-11-25T19:15:24.425451+00:00",
+    "updated_at": "2026-12-12T02:27:55.945399+00:00",
     "unit_number": "",
     "available_date": "Available Now",
     "deposit": "$1,000",
@@ -3262,7 +3262,7 @@
     ],
     "cover_photo": "https://photos.zillowstatic.com/fp/82c2d73b52464e580e10865df6c54d2e-p_d.jpg",
     "created_at": "2026-08-16T19:34:43.304485+00:00",
-    "updated_at": "2026-11-25T19:15:24.893564+00:00",
+    "updated_at": "2026-12-12T02:27:56.576686+00:00",
     "crime_safety": {
       "name": "95008: Campbell & Pruneyard",
       "zip": "95008",
@@ -3337,7 +3337,7 @@
     ],
     "cover_photo": "https://photos.zillowstatic.com/fp/82c2d73b52464e580e10865df6c54d2e-p_d.jpg",
     "created_at": "2026-08-16T19:34:43.304500+00:00",
-    "updated_at": "2026-11-25T19:15:24.893598+00:00",
+    "updated_at": "2026-12-12T02:27:56.576718+00:00",
     "crime_safety": {
       "name": "95008: Campbell & Pruneyard",
       "zip": "95008",
@@ -3412,7 +3412,7 @@
     ],
     "cover_photo": "https://photos.zillowstatic.com/fp/82c2d73b52464e580e10865df6c54d2e-p_d.jpg",
     "created_at": "2026-08-16T19:34:43.304505+00:00",
-    "updated_at": "2026-11-25T19:15:24.893609+00:00",
+    "updated_at": "2026-12-12T02:27:56.576723+00:00",
     "crime_safety": {
       "name": "95008: Campbell & Pruneyard",
       "zip": "95008",
@@ -3487,7 +3487,7 @@
     ],
     "cover_photo": "https://photos.zillowstatic.com/fp/82c2d73b52464e580e10865df6c54d2e-p_d.jpg",
     "created_at": "2026-08-16T19:34:43.304509+00:00",
-    "updated_at": "2026-11-25T19:15:24.893616+00:00",
+    "updated_at": "2026-12-12T02:27:56.576728+00:00",
     "crime_safety": {
       "name": "95008: Campbell & Pruneyard",
       "zip": "95008",
@@ -3545,7 +3545,7 @@
     ],
     "cover_photo": "https://photos.zillowstatic.com/fp/c1cbbdfbfe05bb06231be5b8367d7f9c-p_d.jpg",
     "created_at": "2026-08-17T03:46:05.867298+00:00",
-    "updated_at": "2026-11-25T19:15:25.450467+00:00",
+    "updated_at": "2026-12-12T02:27:57.147443+00:00",
     "hazard_proximity": {
       "superfund_mi": 0.48
     },
@@ -3577,9 +3577,9 @@
     "source": "Zillow",
     "type": "Apartment",
     "status": "available",
-    "rent_display": "$2,993 - $4,800",
-    "rent_min": 2993,
-    "rent_max": 4800,
+    "rent_display": "$2,934 - $4,450",
+    "rent_min": 2934,
+    "rent_max": 4450,
     "bedrooms": 1.0,
     "bathrooms": 1.0,
     "sqft": 520,
@@ -3612,7 +3612,7 @@
     ],
     "cover_photo": "https://photos.zillowstatic.com/fp/2220fa5a2fa132fe0c01b2adc1d7ef42-p_d.jpg",
     "created_at": "2026-08-17T03:47:18.580468+00:00",
-    "updated_at": "2026-11-25T19:15:25.986414+00:00",
+    "updated_at": "2026-12-12T02:27:57.773204+00:00",
     "hazard_proximity": {
       "superfund_mi": 7.17
     },
@@ -3679,7 +3679,7 @@
     ],
     "cover_photo": "https://photos.zillowstatic.com/fp/2ff9e5ff4baa2cbfc11b405262c3a64e-p_d.jpg",
     "created_at": "2026-08-17T03:48:18.524317+00:00",
-    "updated_at": "2026-11-25T19:15:26.540263+00:00",
+    "updated_at": "2026-12-12T02:27:58.320812+00:00",
     "hazard_proximity": {
       "superfund_mi": 0.48
     },
@@ -3746,7 +3746,7 @@
     ],
     "cover_photo": "https://photos.zillowstatic.com/fp/de36f555c1cddad6eb4b11fdd8a2e810-p_d.jpg",
     "created_at": "2026-08-17T03:49:26.140636+00:00",
-    "updated_at": "2026-11-25T19:15:27.096978+00:00",
+    "updated_at": "2026-12-12T02:27:58.988505+00:00",
     "hazard_proximity": {
       "superfund_mi": 0.48
     },
@@ -3778,9 +3778,9 @@
     "source": "Zillow",
     "type": "Apartment",
     "status": "available",
-    "rent_display": "$3,595",
-    "rent_min": 3595,
-    "rent_max": 3595,
+    "rent_display": "$3,555",
+    "rent_min": 3555,
+    "rent_max": 3555,
     "bedrooms": 2.0,
     "bathrooms": 2.0,
     "sqft": 900,
@@ -3816,7 +3816,7 @@
     ],
     "cover_photo": "https://photos.zillowstatic.com/fp/b3911b432d08c1f5a3aec2fdd6491acb-p_d.jpg",
     "created_at": "2026-08-17T03:50:21.234408+00:00",
-    "updated_at": "2026-11-25T19:15:27.667446+00:00",
+    "updated_at": "2026-12-12T02:27:59.533042+00:00",
     "hazard_proximity": {
       "superfund_mi": 2.33
     },
@@ -3884,7 +3884,7 @@
     ],
     "cover_photo": "https://photos.zillowstatic.com/fp/dbdb543f55c90df839b0571b78b521b0-p_d.jpg",
     "created_at": "2026-08-17T03:53:51.843852+00:00",
-    "updated_at": "2026-11-25T19:15:28.157360+00:00",
+    "updated_at": "2026-12-12T02:28:00.059168+00:00",
     "hazard_proximity": {
       "superfund_mi": 0.48
     },
@@ -3916,9 +3916,9 @@
     "source": "Zillow",
     "type": "Apartment",
     "status": "available",
-    "rent_display": "$3,600 - $3,722",
+    "rent_display": "$3,600 - $3,733",
     "rent_min": 3600,
-    "rent_max": 3722,
+    "rent_max": 3733,
     "bedrooms": 2.0,
     "bathrooms": 1.0,
     "sqft": 1229,
@@ -3951,7 +3951,7 @@
     ],
     "cover_photo": "https://photos.zillowstatic.com/fp/ce19bef302402294e76e5a39d90cf494-p_d.jpg",
     "created_at": "2026-08-17T03:56:38.453329+00:00",
-    "updated_at": "2026-11-25T19:15:28.624890+00:00",
+    "updated_at": "2026-12-12T02:28:00.613468+00:00",
     "hazard_proximity": {
       "superfund_mi": 2.23
     },
@@ -3983,8 +3983,8 @@
     "source": "Zillow",
     "type": "Apartment",
     "status": "available",
-    "rent_display": "$2,793 - $2,900",
-    "rent_min": 2793,
+    "rent_display": "$2,754 - $2,900",
+    "rent_min": 2754,
     "rent_max": 2900,
     "bedrooms": 1.0,
     "bathrooms": 1.0,
@@ -4018,7 +4018,7 @@
     ],
     "cover_photo": "https://photos.zillowstatic.com/fp/5b8d7f11f290ef9e11e7b86b08b59d6d-p_d.jpg",
     "created_at": "2026-08-17T03:57:47.222337+00:00",
-    "updated_at": "2026-11-25T19:15:29.257186+00:00",
+    "updated_at": "2026-12-12T02:28:01.157741+00:00",
     "hazard_proximity": {
       "superfund_mi": 5.29
     },
@@ -4085,7 +4085,7 @@
     ],
     "cover_photo": "https://photos.zillowstatic.com/fp/75b1a6c133c79144e30afd4dc9018052-p_d.jpg",
     "created_at": "2026-08-17T03:58:48.375521+00:00",
-    "updated_at": "2026-11-25T19:15:29.767551+00:00",
+    "updated_at": "2026-12-12T02:28:01.832391+00:00",
     "hazard_proximity": {
       "superfund_mi": 0.48
     },
@@ -4152,7 +4152,7 @@
     ],
     "cover_photo": "https://photos.zillowstatic.com/fp/c6b0f33ef5b0cdd7e081dcb940120338-p_d.jpg",
     "created_at": "2026-08-17T04:00:11.343721+00:00",
-    "updated_at": "2026-11-25T19:15:30.442677+00:00",
+    "updated_at": "2026-12-12T02:28:02.406148+00:00",
     "hazard_proximity": {
       "superfund_mi": 0.48
     },
@@ -4388,9 +4388,9 @@
     "url": "https://www.zillow.com/homedetails/97-E-Saint-James-St-San-Jose-CA-95112/464389060_zpid/",
     "type": "Condo",
     "status": "available",
-    "rent_display": "$2,750",
-    "rent_min": 2750,
-    "rent_max": 2750,
+    "rent_display": "$2,865",
+    "rent_min": 2865,
+    "rent_max": 2865,
     "bedrooms": 1.0,
     "bathrooms": 1.0,
     "sqft": 893,
@@ -4421,7 +4421,7 @@
       "fee": ""
     },
     "created_at": "2026-08-19T06:01:24.523398+00:00",
-    "updated_at": "2026-11-25T19:15:31.017913+00:00",
+    "updated_at": "2026-12-12T02:28:03.166620+00:00",
     "hazard_proximity": {
       "superfund_mi": 2.08
     },
@@ -4556,7 +4556,7 @@
       "fee": "$50"
     },
     "created_at": "2026-08-19T07:17:42.869004+00:00",
-    "updated_at": "2026-11-25T19:15:31.560577+00:00",
+    "updated_at": "2026-12-12T02:28:03.759723+00:00",
     "hazard_proximity": {
       "superfund_mi": 0.66
     },
@@ -4626,7 +4626,7 @@
     ],
     "cover_photo": "https://photos.zillowstatic.com/fp/3026c4c1d25959c322e07c1db13c5087-p_d.jpg",
     "created_at": "2026-08-24T22:40:45.062615+00:00",
-    "updated_at": "2026-11-16T19:36:12.836927+00:00",
+    "updated_at": "2026-12-12T02:28:04.414183+00:00",
     "hazard_proximity": {
       "superfund_mi": 3.91
     },
@@ -4697,7 +4697,7 @@
     ],
     "cover_photo": "https://photos.zillowstatic.com/fp/1b60ea07d1934662d31738b8e144bb54-p_d.jpg",
     "created_at": "2026-08-25T17:18:12.925158+00:00",
-    "updated_at": "2026-11-16T19:36:13.460020+00:00",
+    "updated_at": "2026-12-12T02:28:04.988864+00:00",
     "hazard_proximity": {
       "superfund_mi": 4.32
     },
@@ -4768,7 +4768,7 @@
     ],
     "cover_photo": "https://photos.zillowstatic.com/fp/ca97af789955f7bc28e16f0b53b124a0-p_d.jpg",
     "created_at": "2026-08-26T03:19:21.132690+00:00",
-    "updated_at": "2026-11-16T19:36:14.008098+00:00",
+    "updated_at": "2026-12-12T02:28:05.721397+00:00",
     "hazard_proximity": {
       "superfund_mi": 2.66
     },
